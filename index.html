@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>موزیک پلیر</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="singerPic">
+        <img id="singerPic" src="" alt="" />
+      </div>
+      <p id="musicTitle"></p>
+      <p id="signerName"></p>
+
+      <!-- timer line -->
+      <div
+        style="
+          width: 90%;
+          display: flex;
+          flex-direction: row;
+          flex-wrap: nowrap;
+          justify-content: space-between;
+          align-items: center;
+          gap: 20px;
+        "
+      >
+        <span class="timerCounter"></span>
+        <div class="timer-linePart">
+          <div id="timer-line" class="timer-line"></div>
+        </div>
+        <span class="currentTimer">00:00</span>
+      </div>
+      <audio src=""></audio>
+
+      <div class="actionPart">
+        <!-- next -->
+        <button id="btnNext">
+          <img src="./img/next-btn.svg" alt="" />
+        </button>
+        <!-- start/pause -->
+        <button id="btnPlay_Pause">
+          <img src="./img/play-btn.svg" alt="" />
+        </button>
+        <!-- pre -->
+        <button id="btnPre">
+          <img src="./img/pre-btn.svg" alt="" />
+        </button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
